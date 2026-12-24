@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   publish-container-image:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
       # Push to ghcr.io with the workflow's GITHUB_TOKEN
